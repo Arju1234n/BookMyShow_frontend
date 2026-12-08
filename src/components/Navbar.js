@@ -22,7 +22,7 @@ const Navbar = () => {
         <span className="navbar__brand-icon">
           <FiFilm />
         </span>
-        BookMyShow
+        CineBook
       </Link>
 
       <div className="navbar__links">

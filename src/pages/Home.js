@@ -34,9 +34,9 @@ const Home = () => {
       {/* Hero Section */}
       <section className="hero container">
         <div className="hero__content">
-          <span className="hero__eyebrow">Tonight’s picks, curated for you</span>
+          <span className="hero__eyebrow">A Smart Movie Ticket Booking Platform</span>
           <h1 className="hero__title">
-            Your Next Great Movie Experience Starts Here
+            Your Movies. Your Seats. Your Experience.
           </h1>
           <p className="hero__subtitle">
             Browse new releases, lock in the perfect showtime, pick your seats, and book tickets in seconds.
@@ -142,7 +142,7 @@ const Home = () => {
       {/* Footer */}
       <footer className="footer">
         <p className="footer__text">
-          © 2026 <a href="/">BookMyShow</a>. Made with ❤️ for movie lovers.
+          © 2026 <a href="/">CineBook</a>. Made with ❤️ for movie lovers.
         </p>
       </footer>
     </div>

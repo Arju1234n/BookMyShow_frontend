@@ -42,7 +42,7 @@ const Register = () => {
       <div className="auth-card animate-fadeInUp">
         <h1 className="auth-card__title">Create Account</h1>
         <p className="auth-card__subtitle">
-          Join BookMyShow and start booking movies today
+          Join CineBook and start booking movies today
         </p>
 
         {error && (
