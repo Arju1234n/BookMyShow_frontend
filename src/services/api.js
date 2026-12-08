@@ -1,7 +1,11 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'https://book-my-show-backend-bejg.vercel.app',
+  baseURL:
+    process.env.REACT_APP_API_URL ||
+    (process.env.NODE_ENV === 'production'
+      ? 'https://book-my-show-backend-bejg.vercel.app'
+      : 'http://localhost:5000'),
 });
 
 // Attach JWT token to every request if available
